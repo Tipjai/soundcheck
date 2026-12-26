@@ -6,6 +6,10 @@
 
 [RSS](https://tipjai.github.io/soundcheck/rss.xml)
 
+[งานวิจัยภาษาไทย](https://tipjai.github.io/soundcheck/research-th/)
+
+[Research in English](https://tipjai.github.io/soundcheck/research-en/)
+
 ![ตัวอย่างการ์ด](img/alert-preview.webp)
 
 - [01 / OBS Studio — วิธีให้ข้อความโดเนทขึ้นจอ OBS](https://tipjai.github.io/soundcheck/obs/)
